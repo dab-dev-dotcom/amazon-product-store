@@ -54,4 +54,4 @@ Follow these instructions to set up and run the project on your local machine.
    Once the server starts running, you will see a local URL in your terminal (usually `http://localhost:5173/`). Ctrl+Click or open that URL in your web browser to view the application.
 
 ## Author
-Developed by **Dawood** as part of Day 3 Fullstack Development React Activity.
+Developed by **Dawood** as part of Fullstack Development Activity.
